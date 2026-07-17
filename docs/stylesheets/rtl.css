@@ -1,0 +1,12 @@
+:root { --md-text-font: Tahoma, "Segoe UI", Arial, sans-serif; --md-code-font: Consolas, monospace; }
+html, body, .md-typeset { direction: rtl; text-align: right; }
+.md-typeset pre, .md-typeset code, .md-typeset kbd, .highlight, .mermaid { direction: ltr; text-align: left; unicode-bidi: isolate; }
+.md-typeset table { width: 100%; display: table; font-size: .82rem; }
+.md-typeset th, .md-typeset td { text-align: right; vertical-align: top; }
+.md-typeset a { overflow-wrap: anywhere; }
+@media print {
+  .md-header, .md-sidebar, .md-footer { display: none !important; }
+  .md-main__inner, .md-content { margin: 0; max-width: none; }
+  pre, table, blockquote { break-inside: avoid; }
+  body { color: #000; background: #fff; }
+}

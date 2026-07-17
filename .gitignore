@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+site/
+build/its-field-engineer-handbook-complete.md
